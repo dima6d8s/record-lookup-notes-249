@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dima6d8s.github.io/record-lookup-notes-249/sitemap.xml
